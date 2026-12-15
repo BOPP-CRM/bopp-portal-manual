@@ -5,3 +5,28 @@
   --vp-font-family-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
     'Liberation Mono', 'Courier New', monospace;
 }
+
+/* ไม่ให้ข้อความภาษาไทยบนหน้าแรกตัดกลางคำ */
+.VPHero .name,
+.VPHero .text,
+.VPHero .tagline,
+.VPFeature .title,
+.VPFeature .details {
+  word-break: keep-all;
+  overflow-wrap: normal;
+  line-break: strict;
+  text-wrap: balance;
+}
+
+/* ภาพหน้าจอประกอบ: มีขอบบางและมุมโค้ง */
+.vp-doc img {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  margin: 12px 0 4px;
+}
+
+/* ตาราง field อ่านง่ายขึ้น */
+.vp-doc table {
+  display: table;
+  width: 100%;
+}

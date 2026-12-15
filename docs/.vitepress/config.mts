@@ -32,7 +32,7 @@ export default defineConfig({
         "collapsed": false,
         "items": [
           {
-            "text": "รับคำเชิญ & เข้าสู่ระบบ",
+            "text": "รับคำเชิญและเข้าสู่ระบบ",
             "link": "/getting-started/invite-login"
           },
           {

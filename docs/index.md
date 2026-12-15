@@ -2,12 +2,11 @@
 layout: home
 
 hero:
-  name: คู่มือการใช้งาน BOPP Portal
-  text: เรียนรู้การใช้งานระบบทีละขั้นตอน
-  tagline: คู่มือภาษาไทย อธิบายทุกเมนูและทุกฟีเจอร์ของ BOPP Portal พร้อมภาพหน้าจอประกอบ
+  name: BOPP Portal
+  text: คู่มือการใช้งาน
   actions:
     - theme: brand
-      text: เริ่มต้นใช้งาน
+      text: เริ่มใช้งาน
       link: /getting-started/invite-login
     - theme: alt
       text: เปิด BOPP Portal
@@ -15,7 +14,7 @@ hero:
 
 features:
   - title: เริ่มต้นใช้งาน
-    details: รับคำเชิญ & เข้าสู่ระบบ, ภาพรวมเมนู
+    details: รับคำเชิญและเข้าสู่ระบบ, เมนูทั้งหมด
     link: /getting-started/invite-login
   - title: ภาพรวม
     details: แดชบอร์ด, ข้อมูล Partner
@@ -27,7 +26,7 @@ features:
     details: ตรวจสอบใบเสร็จ, จัดการคูปอง, รางวัล QR Code
     link: /rewards/receipts
   - title: รายการขาย
-    details: รายการขาย
+    details: รายการขายจากใบเสร็จ, Zortout และ Omisell
     link: /sales/sales
   - title: ระบบ
     details: จัดการทีม, การเชื่อมต่อ
